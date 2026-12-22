@@ -1,0 +1,40 @@
+2026-12-22 07:12:30 WARN  [web] Slow response 2100ms user=asmith
+2026-12-22 07:41:30 WARN  [web] Slow response 2100ms user=bjones
+2026-12-22 08:02:30 INFO  [batch] Job position-load started (scheduled 06:00, delayed)
+2026-12-22 08:09:30 WARN  [db] Connection pool at 90% (18/20)
+2026-12-22 08:14:35 ERROR [db] Connection pool exhausted (20/20)
+2026-12-22 08:14:36 ERROR [report] P&L report failed user=cpatel reason=no database connection
+2026-12-22 08:15:35 ERROR [db] Connection pool exhausted (20/20)
+2026-12-22 08:15:36 ERROR [report] P&L report failed user=dkhan reason=no database connection
+2026-12-22 08:16:35 ERROR [db] Connection pool exhausted (20/20)
+2026-12-22 08:16:36 ERROR [report] P&L report failed user=asmith reason=no database connection
+2026-12-22 08:17:35 ERROR [db] Connection pool exhausted (20/20)
+2026-12-22 08:17:36 ERROR [report] P&L report failed user=bjones reason=no database connection
+2026-12-22 08:18:35 ERROR [db] Connection pool exhausted (20/20)
+2026-12-22 08:18:36 ERROR [report] P&L report failed user=cpatel reason=no database connection
+2026-12-22 08:19:35 ERROR [db] Connection pool exhausted (20/20)
+2026-12-22 08:19:36 ERROR [report] P&L report failed user=dkhan reason=no database connection
+2026-12-22 08:20:35 ERROR [db] Connection pool exhausted (20/20)
+2026-12-22 08:20:36 ERROR [report] P&L report failed user=asmith reason=no database connection
+2026-12-22 08:21:35 ERROR [db] Connection pool exhausted (20/20)
+2026-12-22 08:21:36 ERROR [report] P&L report failed user=bjones reason=no database connection
+2026-12-22 08:22:35 ERROR [db] Connection pool exhausted (20/20)
+2026-12-22 08:22:36 ERROR [report] P&L report failed user=cpatel reason=no database connection
+2026-12-22 08:23:35 ERROR [db] Connection pool exhausted (20/20)
+2026-12-22 08:23:36 ERROR [report] P&L report failed user=dkhan reason=no database connection
+2026-12-22 08:24:35 ERROR [db] Connection pool exhausted (20/20)
+2026-12-22 08:24:36 ERROR [report] P&L report failed user=asmith reason=no database connection
+2026-12-22 08:25:35 ERROR [db] Connection pool exhausted (20/20)
+2026-12-22 08:25:36 ERROR [report] P&L report failed user=bjones reason=no database connection
+2026-12-22 08:26:35 ERROR [db] Connection pool exhausted (20/20)
+2026-12-22 08:26:36 ERROR [report] P&L report failed user=cpatel reason=no database connection
+2026-12-22 08:27:35 ERROR [db] Connection pool exhausted (20/20)
+2026-12-22 08:27:36 ERROR [report] P&L report failed user=dkhan reason=no database connection
+2026-12-22 08:28:35 ERROR [db] Connection pool exhausted (20/20)
+2026-12-22 08:28:36 ERROR [report] P&L report failed user=asmith reason=no database connection
+2026-12-22 08:29:35 ERROR [db] Connection pool exhausted (20/20)
+2026-12-22 08:29:36 ERROR [report] P&L report failed user=bjones reason=no database connection
+2026-12-22 08:30:35 ERROR [db] Connection pool exhausted (20/20)
+2026-12-22 08:30:36 ERROR [report] P&L report failed user=cpatel reason=no database connection
+2026-12-22 08:31:30 INFO  [batch] Job position-load finished, 15 connections released
+2026-12-22 08:50:30 WARN  [web] Slow response 2100ms user=cpatel
